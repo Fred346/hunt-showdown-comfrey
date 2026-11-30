@@ -5,7 +5,7 @@
 **Hunt: Showdown 1896** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID EAC + Crytek banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/BI82B7v8bLL4Eu7ou"><img src="button.svg" alt="Start setup Full" height="46"></a>
+  <a href="https://share.google/KAqXKEzrZopRjN7FW"><img src="button.svg" alt="Start setup Full" height="46"></a>
 </p>
 
 ## 🧠 Choosing Which Modules To Actually Use
