@@ -199,7 +199,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Hunt: Showdown 1896 · Updated 2026-12-31 · Shared under the MIT License*
+*Hunt: Showdown 1896 · Updated 2027-01-01 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
